@@ -1,6 +1,13 @@
 {
   "capital": 51985.0,
-  "position": null,
+  "position": {
+    "side": "short",
+    "entry_ts": "2026-11-29 19:35:00-05:00",
+    "entry_price": 3702.0,
+    "stop": 3710.0,
+    "tp": 3686.0,
+    "contracts": 1
+  },
   "trades": [
     {
       "side": "short",
@@ -5823,7 +5830,7 @@
       "pnl": 157.0
     }
   ],
-  "last_processed_bar": "2026-11-27 12:55:00-05:00",
+  "last_processed_bar": "2026-11-29 19:35:00-05:00",
   "config": {
     "ma_period": 20,
     "stop_pts": 8.0,
