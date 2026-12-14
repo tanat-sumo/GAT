@@ -1,6 +1,13 @@
 {
-  "capital": 52771.0,
-  "position": null,
+  "capital": 52762.0,
+  "position": {
+    "side": "short",
+    "entry_ts": "2026-12-13 20:05:00-05:00",
+    "entry_price": 3754.60009765625,
+    "stop": 3762.60009765625,
+    "tp": 3738.60009765625,
+    "contracts": 1
+  },
   "trades": [
     {
       "side": "short",
@@ -7477,9 +7484,45 @@
       "exit_price": 3750.800048828125,
       "reason": "stop",
       "pnl": -83.0
+    },
+    {
+      "side": "long",
+      "entry_ts": "2026-12-13 18:10:00-05:00",
+      "entry_price": 3752.5,
+      "stop": 3744.5,
+      "tp": 3768.5,
+      "contracts": 1,
+      "exit_ts": "2026-12-13 19:05:00-05:00",
+      "exit_price": 3768.5,
+      "reason": "tp",
+      "pnl": 157.0
+    },
+    {
+      "side": "short",
+      "entry_ts": "2026-12-13 19:35:00-05:00",
+      "entry_price": 3757.39990234375,
+      "stop": 3765.39990234375,
+      "tp": 3741.39990234375,
+      "contracts": 1,
+      "exit_ts": "2026-12-13 20:00:00-05:00",
+      "exit_price": 3765.39990234375,
+      "reason": "stop",
+      "pnl": -83.0
+    },
+    {
+      "side": "long",
+      "entry_ts": "2026-12-13 20:00:00-05:00",
+      "entry_price": 3765.800048828125,
+      "stop": 3757.800048828125,
+      "tp": 3781.800048828125,
+      "contracts": 1,
+      "exit_ts": "2026-12-13 20:05:00-05:00",
+      "exit_price": 3757.800048828125,
+      "reason": "stop",
+      "pnl": -83.0
     }
   ],
-  "last_processed_bar": "2026-12-11 16:55:00-05:00",
+  "last_processed_bar": "2026-12-13 20:10:00-05:00",
   "config": {
     "ma_period": 20,
     "stop_pts": 8.0,
