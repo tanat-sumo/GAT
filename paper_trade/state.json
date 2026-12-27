@@ -1,5 +1,5 @@
 {
-  "capital": 53008.0,
+  "capital": 52925.0,
   "position": null,
   "trades": [
     {
@@ -8449,9 +8449,21 @@
       "exit_price": 3641.0,
       "reason": "stop",
       "pnl": -83.0
+    },
+    {
+      "side": "long",
+      "entry_ts": "2026-12-27 18:00:00-05:00",
+      "entry_price": 3651.0,
+      "stop": 3643.0,
+      "tp": 3667.0,
+      "contracts": 1,
+      "exit_ts": "2026-12-27 18:15:00-05:00",
+      "exit_price": 3643.0,
+      "reason": "stop",
+      "pnl": -83.0
     }
   ],
-  "last_processed_bar": "2026-12-24 12:55:00-05:00",
+  "last_processed_bar": "2026-12-27 18:25:00-05:00",
   "config": {
     "ma_period": 20,
     "stop_pts": 8.0,
